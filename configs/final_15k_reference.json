@@ -1,0 +1,86 @@
+{
+  "split_sha256": {
+    "sample_50k": "27fa6a2c9c4de20ff6179ecf1d06c9128e5cfb98c978a436d5b8e5ba399fe71d",
+    "teacher_train_35k": "4bd97b1bc92a0629fa61e679d9d170a6fcd9911223d67306612afc299dede35d",
+    "teacher_test_15k": "8eb83710fa723f6f88d987bff36bb80c42ada9addc3c93e72cdd958439f9b7e8"
+  },
+  "split_seed": 42,
+  "fit_rows": 35000,
+  "test_rows": 15000,
+  "test_history": "The original teacher held-out test was scored in Phase 1; it was not used in later selection.",
+  "tail_groups": [
+    {
+      "id": 0,
+      "name": "arxiv cs na"
+    },
+    {
+      "id": 1,
+      "name": "arxiv cs mm"
+    },
+    {
+      "id": 12,
+      "name": "arxiv cs gl"
+    },
+    {
+      "id": 14,
+      "name": "arxiv cs sc"
+    },
+    {
+      "id": 15,
+      "name": "arxiv cs ar"
+    },
+    {
+      "id": 17,
+      "name": "arxiv cs gr"
+    },
+    {
+      "id": 21,
+      "name": "arxiv cs oh"
+    },
+    {
+      "id": 29,
+      "name": "arxiv cs pf"
+    },
+    {
+      "id": 32,
+      "name": "arxiv cs ms"
+    },
+    {
+      "id": 35,
+      "name": "arxiv cs os"
+    }
+  ],
+  "tail_source": "Frozen 28K random_50k taxonomy in results/class_groups.csv.",
+  "standardization": "Existing features float32 -> float64; shared StandardScaler.fit_transform on original 35K, transform 15K once.",
+  "mlp_params": {
+    "hidden_layer_sizes": [
+      128
+    ],
+    "max_iter": 500,
+    "early_stopping": true,
+    "n_iter_no_change": 20,
+    "learning_rate_init": 0.0003,
+    "alpha": 0.001,
+    "random_state": 42
+  },
+  "svc_params": {
+    "C": 2,
+    "cache_size": 1024,
+    "gamma": 0.0078125,
+    "kernel": "rbf",
+    "random_state": 42
+  },
+  "class_weight_alpha": 0.5,
+  "rho": [
+    0,
+    1
+  ],
+  "offset": "(max(log pi)-log pi[c])/(max(log pi)-min(log pi)) from original 35K, else zero; classes_ order.",
+  "cpu_ids": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "thread_cap": 4
+}

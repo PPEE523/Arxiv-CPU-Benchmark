@@ -1,0 +1,47 @@
+{
+  "reference": "alpha0.5-C2",
+  "reference_config_sha256": "d912281d8cb7a0ecca721fbfa69d8b217c2f217dc33731a731070dc78404d723",
+  "training_weight_alpha": 0.5,
+  "rho": [
+    0,
+    1
+  ],
+  "fit_calls": 3,
+  "rows": 28000,
+  "version": {
+    "python": "3.9.23",
+    "sklearn": "1.6.1"
+  },
+  "cpu_affinity": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "positive_macro_f1_folds": 3,
+  "threshold_checks": {
+    "two_macro_f1_positive_folds": true,
+    "mean_macro_f1_higher": true,
+    "mean_tail_recall_higher": true,
+    "mean_accuracy_within_0_005": true
+  },
+  "passed": true,
+  "native_mismatch_total": 600,
+  "native_pooled": {
+    "accuracy": 0.5516071428571429,
+    "macro_f1": 0.36034125269579353,
+    "tail_recall": 0.09265377687706448
+  },
+  "mean_delta": {
+    "accuracy": -3.5738519633787824e-05,
+    "macro_f1": 0.0039960448549100636,
+    "tail_recall": 0.01299467400071036
+  },
+  "pooled_counts": {
+    "native": 70,
+    "rho0": 64,
+    "rho1": 75,
+    "tail_support": 642
+  },
+  "results_sha256": "d196ad29e74e9efadff40df2700cc14a015c4c13dc516b899d2d8315872eb1ff"
+}

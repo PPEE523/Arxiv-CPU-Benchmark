@@ -1,0 +1,2 @@
+# Preserve byte-level checksums of archived text and frozen protocol files.
+* -text

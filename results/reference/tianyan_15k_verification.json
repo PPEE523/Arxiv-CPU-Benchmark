@@ -1,0 +1,41 @@
+{
+  "results_sha256": "dfc6df1702b48fa77dbad72cb01f3bda59605af2c5d9098c37d89925b1d5544c",
+  "split_sha256": {
+    "sample_50k": "27fa6a2c9c4de20ff6179ecf1d06c9128e5cfb98c978a436d5b8e5ba399fe71d",
+    "teacher_train_35k": "4bd97b1bc92a0629fa61e679d9d170a6fcd9911223d67306612afc299dede35d",
+    "teacher_test_15k": "8eb83710fa723f6f88d987bff36bb80c42ada9addc3c93e72cdd958439f9b7e8"
+  },
+  "fit_calls": {
+    "teacher_mlp": 1,
+    "weighted_svc": 1
+  },
+  "prediction_calls": {
+    "mlp_predict": 1,
+    "svc_predict": 1,
+    "svc_decision_function": 1
+  },
+  "fit_warnings": {
+    "mlp": [],
+    "svc": []
+  },
+  "mlp_epochs": 46,
+  "support_vectors": 29875,
+  "native_rho0_mismatch": 277,
+  "mismatches_outside_top_vote_ties": 0,
+  "top_vote_ties": 521,
+  "delta_rho1_vs_rho0": {
+    "accuracy": -0.0019333333333333425,
+    "macro_f1": -3.0473669437647288e-05,
+    "tail_recall": 0.013682083997873462,
+    "tail_correct": 6
+  },
+  "delta_rho1_vs_native": {
+    "accuracy": -0.0005333333333333856,
+    "macro_f1": 0.0006435245203644246,
+    "tail_recall": 0.007682083997873457,
+    "tail_correct": 3
+  },
+  "shared_train_standardization_s": 0.04697980000000079,
+  "shared_test_transform_s": 0.008702499999998281,
+  "fit_test_overlap": 0
+}

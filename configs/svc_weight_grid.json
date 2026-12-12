@@ -1,0 +1,241 @@
+{
+  "frozen_at": "2026-12-09T00:16:09.180+08:00",
+  "input_sha256": {
+    "configs/evaluation_protocol.json": "e2fc858d6be8e25ad92bd7c20f8118b00e774b5d9aa5193b1e8cbf1fce270503",
+    "configs/joint_tuning.json": "f473cf0f02b95ac80492cf4697a5d79e24969d309fc7f5f78e1c50fd724fc767",
+    "configs/teacher_mlp.json": "f7f1b037a1242db2e817b7c53330758ccc49e20bde4b83c232d87bd3bb142c10",
+    "results/class_groups.csv": "0892fb62f0ac2bb9da6a10f99af518dc760bc569015c9d09bdba153de774022f",
+    "logs/benchmark.log": "9e9280c315b7c9df59b1f7efafabd652f2b37ed743a4c95b9ba08bae0a4f6d45",
+    "logs/ogbn_arxiv_v1_manifest.json": "bf7de9c68198f59656f1d4f8129056e0e1df9074396ca5c351a8a1058687a183",
+    "results/reference/svc_grid_reuse.jsonl": "1f999e138d82f2f8acbd7bf61bf2a848a9e3186a214e3c5da816d8398db05b35",
+    "results/reference/svc_anchor.json": "aa7187ae9bb8f01445d3c783a2365d47baccf8d2f5aacb08667f66378b9136da",
+    "data/arxiv/raw/node-feat.csv.gz": "60a844c7aff2f129335d34da2f6b9271bd1cac03aff8c70c229e6f0d13624718",
+    "data/arxiv/raw/node-label.csv.gz": "b06e7cf75d909de66ce49bc4188a6dc525224f85dd6dcb36137de3d9321830d1"
+  },
+  "params": {
+    "C": 4,
+    "cache_size": 1024,
+    "gamma": 0.0078125,
+    "kernel": "rbf"
+  },
+  "protocol": {
+    "sklearn": "1.6.1",
+    "python": "3.9.23",
+    "cpu_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "thread_cap": 4,
+    "seed": 42,
+    "folds": [
+      {
+        "train_rows": 18666,
+        "val_rows": 9334,
+        "train_sha256": "348e667cb908d0d8965fd52d17afb37afe5ff2d0cdc4ce57d6f4ce1bf955bfba",
+        "val_sha256": "b637ceb6eca3aa148c285aa4ecc18fc597f1ecaf54535a4a6c5cf89f271b5182",
+        "train_min_support": 4,
+        "val_min_support": 2
+      },
+      {
+        "train_rows": 18667,
+        "val_rows": 9333,
+        "train_sha256": "4f32f6b9923d0cf1f8ff95fa8978a5c6a3224078e1adf0cad10765a2c9515821",
+        "val_sha256": "1793a53327133ecf363c582d07eb9390041d29f58aa18df57f6d682641e6373d",
+        "train_min_support": 4,
+        "val_min_support": 2
+      },
+      {
+        "train_rows": 18667,
+        "val_rows": 9333,
+        "train_sha256": "4631b8a819cc6ffd94ce47492de4f916622fece6b050defd50851f0d8f2d03b2",
+        "val_sha256": "36944bc26cb92968f04401738f525162a19418782713eae6a166ff68220d04a0",
+        "train_min_support": 4,
+        "val_min_support": 2
+      }
+    ],
+    "outer_train_sha256": "f8b2c8b17fae8b677257e011a7b2a3e42ed36bdfb0dcc90a589134de87b38492",
+    "groups_sha256": "0892fb62f0ac2bb9da6a10f99af518dc760bc569015c9d09bdba153de774022f",
+    "preprocessing": "raw float32 then StandardScaler on float64, fitted separately on fold training set",
+    "normalization": "sample mean one using fold train counts; native balanced for alpha=1; None for alpha=0"
+  },
+  "seed": 42,
+  "timeout_s": 600,
+  "trials": [
+    {
+      "id": "alpha0-C2",
+      "alpha": 0.0,
+      "C": 2,
+      "weight_rule": null,
+      "config_sha256": "612029a39e79bd29f4f40e6cfe6d15d80c9746f7d37ec8a52f4ebd538dcebdf2",
+      "reuse": null
+    },
+    {
+      "id": "alpha0-C4",
+      "alpha": 0.0,
+      "C": 4,
+      "weight_rule": null,
+      "config_sha256": "2f82354c0b161e69cd962ea2e8ebb75853e55d3dabe50089bcb02f09f82d09fd",
+      "reuse": {
+        "file": "results/reference/svc_grid_reuse.jsonl",
+        "id": "alpha0-C4",
+        "stage": "cv"
+      }
+    },
+    {
+      "id": "alpha0-C8",
+      "alpha": 0.0,
+      "C": 8,
+      "weight_rule": null,
+      "config_sha256": "25368706eaa4a32612a4326b3e9d944cd062a7f6590252195724582997e9febf",
+      "reuse": {
+        "file": "results/reference/svc_grid_reuse.jsonl",
+        "id": "alpha0-C8",
+        "stage": "cv"
+      }
+    },
+    {
+      "id": "alpha0.5-C2",
+      "alpha": 0.5,
+      "C": 2,
+      "weight_rule": 0.5,
+      "config_sha256": "d912281d8cb7a0ecca721fbfa69d8b217c2f217dc33731a731070dc78404d723",
+      "reuse": null
+    },
+    {
+      "id": "alpha0.5-C4",
+      "alpha": 0.5,
+      "C": 4,
+      "weight_rule": 0.5,
+      "config_sha256": "18b48bc8c4983aeb896c67f67e9e40658692233c258657a640e4dfd8e1c2f453",
+      "reuse": {
+        "file": "results/reference/svc_grid_reuse.jsonl",
+        "id": "alpha0.5-C4",
+        "stage": null
+      }
+    },
+    {
+      "id": "alpha0.5-C8",
+      "alpha": 0.5,
+      "C": 8,
+      "weight_rule": 0.5,
+      "config_sha256": "e61ab34168a66956f17b8bbfabc99128aea90d445d644b7731adee7eb5fecba3",
+      "reuse": null
+    },
+    {
+      "id": "alpha0.65-C2",
+      "alpha": 0.65,
+      "C": 2,
+      "weight_rule": 0.65,
+      "config_sha256": "1088f89b3c3a78cd4974fd18c4b2402647a5609a1412e9e0157d6b13f8c15091",
+      "reuse": null
+    },
+    {
+      "id": "alpha0.65-C4",
+      "alpha": 0.65,
+      "C": 4,
+      "weight_rule": 0.65,
+      "config_sha256": "518df43b2768260cfcaea5a6ba7157b010e297874dfd713bd358c23110b5ff4e",
+      "reuse": null
+    },
+    {
+      "id": "alpha0.65-C8",
+      "alpha": 0.65,
+      "C": 8,
+      "weight_rule": 0.65,
+      "config_sha256": "8dca6b5b3634c8417d85db3bd5c08f292a19f63bd6409953fead9d5eddc4e6db",
+      "reuse": null
+    },
+    {
+      "id": "alpha0.75-C2",
+      "alpha": 0.75,
+      "C": 2,
+      "weight_rule": 0.75,
+      "config_sha256": "c1d3584889fc54a3a21be9a3f1eca718320cb3fc2700807f3e32454fe6678693",
+      "reuse": null
+    },
+    {
+      "id": "alpha0.75-C4",
+      "alpha": 0.75,
+      "C": 4,
+      "weight_rule": 0.75,
+      "config_sha256": "765066bd7c9f9cde57ae10104a371d17e5722883faaa9dce2608a5f523c28a63",
+      "reuse": {
+        "file": "results/reference/svc_grid_reuse.jsonl",
+        "id": "alpha0.75-C4",
+        "stage": null
+      }
+    },
+    {
+      "id": "alpha0.75-C8",
+      "alpha": 0.75,
+      "C": 8,
+      "weight_rule": 0.75,
+      "config_sha256": "f415a06e71430e8909b3699cc2f476a8bd36f01e6a1e07d8ed700b60c802e1b9",
+      "reuse": null
+    },
+    {
+      "id": "alpha0.85-C2",
+      "alpha": 0.85,
+      "C": 2,
+      "weight_rule": 0.85,
+      "config_sha256": "07d4b34d3da2a6a74cfd53f16755e080fa493ba0b205587bad778e4681a61ac6",
+      "reuse": null
+    },
+    {
+      "id": "alpha0.85-C4",
+      "alpha": 0.85,
+      "C": 4,
+      "weight_rule": 0.85,
+      "config_sha256": "85b8b94b18be77bf0b9b5439ab73a247951f9445c1bb20814e1fbf0275550b59",
+      "reuse": null
+    },
+    {
+      "id": "alpha0.85-C8",
+      "alpha": 0.85,
+      "C": 8,
+      "weight_rule": 0.85,
+      "config_sha256": "7d03e2afce93c7459f945893ab4f2929fa8407d563abccdc5753af61488bf8da",
+      "reuse": null
+    },
+    {
+      "id": "alpha1-C2",
+      "alpha": 1.0,
+      "C": 2,
+      "weight_rule": "balanced",
+      "config_sha256": "c10a2cbceb00507a7bcef84f9704916f361495051c8da5a7e22c12dfce986164",
+      "reuse": {
+        "file": "results/reference/svc_grid_reuse.jsonl",
+        "id": "alpha1-C2",
+        "stage": "local_c"
+      }
+    },
+    {
+      "id": "alpha1-C4",
+      "alpha": 1.0,
+      "C": 4,
+      "weight_rule": "balanced",
+      "config_sha256": "029e8ee039ad4d454c23f4e1d5806adf9764389c442236559d331ee3b06daffb",
+      "reuse": {
+        "file": "results/reference/svc_grid_reuse.jsonl",
+        "id": "alpha1-C4",
+        "stage": null
+      }
+    },
+    {
+      "id": "alpha1-C8",
+      "alpha": 1.0,
+      "C": 8,
+      "weight_rule": "balanced",
+      "config_sha256": "39c832a4ce59ecbd1c1cfd5fded61fe7493e3e7cbc3acc1d020c17ec7138354d",
+      "reuse": {
+        "file": "results/reference/svc_grid_reuse.jsonl",
+        "id": "alpha1-C8",
+        "stage": "local_c"
+      }
+    }
+  ],
+  "scope": "Frozen 28K stratified folds only. Weights are normalized on fold train counts. Exact matching by SHA-256 of model, weight rule and evaluation protocol. No 7K or 15K scoring.",
+  "original_plan_sha256": "3e9e70cbd8a6cba053d5549a604fa0bc5d8a8a70d064f3dd88045fa50dddd3bd"
+}

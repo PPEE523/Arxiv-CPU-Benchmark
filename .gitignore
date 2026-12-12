@@ -221,3 +221,26 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local dataset, indices, reruns, model binaries, and course-only inputs
+/data/
+/runs/
+/docs/
+/reports/
+/benchmark.py
+*.zip
+*.gz
+*.npz
+*.npy
+*.pkl
+*.pickle
+*.joblib
+*.onnx
+*.pt
+*.pth
+.env
+.env.*
+/logs/*_run.log
+
+# The two allowed teacher split hash lines only
+!/logs/benchmark.log

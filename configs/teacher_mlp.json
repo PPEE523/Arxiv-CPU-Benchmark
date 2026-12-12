@@ -1,0 +1,15 @@
+{
+  "origin": "Teacher-provided benchmark.py, course material retained separately",
+  "teacher_source_sha256": "70133d25d48f843a94c3b4e3ba0c3f5f7e1e85f483ebfd46d3c7e0497038a2e3",
+  "params": {
+    "hidden_layer_sizes": [
+      128
+    ],
+    "max_iter": 500,
+    "early_stopping": true,
+    "n_iter_no_change": 20,
+    "learning_rate_init": 0.0003,
+    "alpha": 0.001,
+    "random_state": 42
+  }
+}

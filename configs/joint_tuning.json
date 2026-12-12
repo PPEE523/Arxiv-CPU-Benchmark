@@ -1,0 +1,39 @@
+{
+  "python": "3.9.23",
+  "sklearn": "1.6.1",
+  "cpu_ids": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "thread_cap": 4,
+  "seed": 42,
+  "folds": [
+    {
+      "train_rows": 18666,
+      "val_rows": 9334,
+      "train_sha256": "348e667cb908d0d8965fd52d17afb37afe5ff2d0cdc4ce57d6f4ce1bf955bfba",
+      "val_sha256": "b637ceb6eca3aa148c285aa4ecc18fc597f1ecaf54535a4a6c5cf89f271b5182",
+      "train_min_support": 4,
+      "val_min_support": 2
+    },
+    {
+      "train_rows": 18667,
+      "val_rows": 9333,
+      "train_sha256": "4f32f6b9923d0cf1f8ff95fa8978a5c6a3224078e1adf0cad10765a2c9515821",
+      "val_sha256": "1793a53327133ecf363c582d07eb9390041d29f58aa18df57f6d682641e6373d",
+      "train_min_support": 4,
+      "val_min_support": 2
+    },
+    {
+      "train_rows": 18667,
+      "val_rows": 9333,
+      "train_sha256": "4631b8a819cc6ffd94ce47492de4f916622fece6b050defd50851f0d8f2d03b2",
+      "val_sha256": "36944bc26cb92968f04401738f525162a19418782713eae6a166ff68220d04a0",
+      "train_min_support": 4,
+      "val_min_support": 2
+    }
+  ],
+  "extra_versions": {}
+}
